@@ -1,14 +1,14 @@
 # Student Performance Analysis
 
-Project Overview
+## Project Overview
 This project analyzes student performance using Python by loading, cleaning, and visualizing student data to gain meaningful insights.
 
-Technologies Used
+## Technologies Used
 - Python
 - Pandas
 - Matplotlib
 
-Features
+## Features
 - Load CSV Dataset
 - Data Cleaning
 - Remove Duplicate Records
@@ -17,17 +17,14 @@ Features
 - Department-wise Student Analysis
 - Data Visualization
 
-Visualizations
+## Visualizations
 - Line Chart
 - Bar Chart
 - Pie Chart
 - Histogram
 
-Dataset
+## Dataset
 - Student Performance Dataset (CSV)
 
-Author
-Soumiya S
-
-## 👩‍💻 Author
+## Author
 **Soumiya S**
